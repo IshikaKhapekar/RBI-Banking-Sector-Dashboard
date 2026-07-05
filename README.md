@@ -185,6 +185,9 @@ The dashboard includes several banking KPIs developed using DAX measures.
 
 ## 📄 Page 1 — RBI Banking Sector Dashboard
 
+<img width="1142" height="638" alt="Screenshot 2026-07-05 191801" src="https://github.com/user-attachments/assets/16bc68eb-5436-4a09-b6fd-9cb12175c9e1" />
+
+
 Executive overview of the Indian banking sector.
 
 Features:
@@ -205,6 +208,9 @@ Features:
 
 ## 📄 Page 2 — Asset Quality & Credit Risk Monitoring
 
+<img width="1140" height="638" alt="Screenshot 2026-07-05 191838" src="https://github.com/user-attachments/assets/c540f83f-bae4-4351-baa9-a6383ff5f74b" />
+
+
 Focuses on banking sector risk and asset quality.
 
 Features:
@@ -220,6 +226,9 @@ Features:
 ---
 
 ## 📄 Page 3 — Insights & Key Findings
+
+<img width="1140" height="642" alt="Screenshot 2026-07-05 191858" src="https://github.com/user-attachments/assets/35ca5af4-c645-4672-8f11-ad40bee8c15d" />
+
 
 Summarizes analytical observations derived from the dashboards.
 
